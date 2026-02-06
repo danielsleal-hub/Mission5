@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Calculator";
+}
+
+<h2>Creative Writing Tutoring Calculator</h2>
+
+<div>
+    <label>Hours Needed:</label>
+    <input id="hours" type="number" />
+</div>
+
+<p id="hoursError" style="color:red; display:none;">
+    Please enter a positive number of hours.
+</p>
+
+<br />
+
+<div>
+    <label>Rate per Hour:</label>
+    <input id="rate" type="text" value="25" readonly />
+</div>
+
+<br />
+
+<button id="calcBtn">Calculate Total</button>
+
+
+<br />
+<br />
+
+<div>
+    <label>Total:</label>
+    <input id="total" type="text" readonly />
+</div>
+
+<p>
+    <a href="/Home/Index">Back to Home</a>
+</p>
+
+@section Scripts {
+    <script src="~/js/calculator.js"></script>
+}
